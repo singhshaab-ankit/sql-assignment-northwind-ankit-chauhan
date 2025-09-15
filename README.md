@@ -17,7 +17,7 @@ The assignment includes **15 SQL problems**, covering a progression from simple 
 - `Problem_Statement_NorthWind_v1.2.pdf` — Official assignment brief with 15 SQL problems.  
 - `northwind_schema.sql` — Database schema and sample data for the Northwind database (tables: Customers, Orders, Products, Employees, Categories, Suppliers, Shippers, OrderDetails).  
 - `Ankit_Chauhan_CPDA_B5.sql` — My solutions to all 15 SQL queries.    
-- `reports/Ankit_Chauhan_Report.docx` — (Optional) written report containing explanations and results.  
+- `report/Ankit_Chauhan_Report.docx` — (Optional) written report containing explanations and results.  
 
 ---
 
